@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the demo restaurant menu with starters, mains, desserts and drinks.">
+  <title>Menu | Oak & Olive</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="announcement">Dinner service Tuesday-Sunday from 5:00 PM. <a href="contact.html#reservation">Reserve your table</a></div>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Oak and Olive home">
+      <span class="brand-mark" aria-hidden="true">O&amp;O</span>
+      <span class="brand-text"><strong>Oak &amp; Olive</strong><span>Modern neighbourhood bistro</span></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list" id="primary-menu">
+        <li><a class="nav-link" href="index.html">Home</a></li><li><a class="nav-link" href="menu.html" aria-current="page">Menu</a></li><li><a class="nav-link" href="about.html">About</a></li><li><a class="nav-link" href="gallery.html">Gallery</a></li><li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary btn-small desktop-cta" href="contact.html#reservation">Reserve a table</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation menu" aria-controls="primary-menu"><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+  <section class="page-hero" style="--hero-image:url('assets/images/pasta.webp')"><div class="container page-hero-content"><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Menu</span></div><p class="eyebrow">Season-led plates</p><h1>Our menu</h1><p>Familiar flavours, fresh produce and a few unexpected details. Prices and dishes are editable demo content.</p></div></section>
+  <section class="section"><div class="container"><div class="section-heading center"><p class="eyebrow">Explore the menu</p><h2>Choose your favourites</h2><p class="lead">Use the filters to browse starters, mains, desserts and drinks.</p></div>
+    <div class="menu-note"><strong>Dietary note:</strong> Symbols are examples only. Customers should update labels and allergen information to match their real kitchen practices.</div>
+    <div class="filter-bar" data-filter-group data-filter-target=".menu-item"><button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter-btn" type="button" data-filter="starter" aria-pressed="false">Starters</button><button class="filter-btn" type="button" data-filter="main" aria-pressed="false">Mains</button><button class="filter-btn" type="button" data-filter="dessert" aria-pressed="false">Desserts</button><button class="filter-btn" type="button" data-filter="drink" aria-pressed="false">Drinks</button></div>
+    <div class="dish-grid">
+      <article class="dish-card menu-item" data-category="starter"><div class="dish-card-media"><img src="assets/images/salad.webp" alt="Salmon and avocado garden salad" loading="lazy"><span class="dish-badge">Starter</span></div><div class="dish-card-body"><div class="dish-title"><h3>Garden Salmon Salad</h3><span class="price">$16</span></div><p>Salmon, avocado, rocket, citrus, cherry tomato and herb dressing.</p><div class="tags"><span class="tag">Gluten-aware</span></div></div></article>
+      <article class="dish-card menu-item" data-category="starter"><div class="dish-card-media"><img src="assets/images/pizza.webp" alt="Margherita pizza with basil" loading="lazy"><span class="dish-badge">Starter</span></div><div class="dish-card-body"><div class="dish-title"><h3>Wood-Fired Flatbread</h3><span class="price">$13</span></div><p>Tomato, mozzarella, basil, olive oil and cracked pepper.</p><div class="tags"><span class="tag">Vegetarian</span></div></div></article>
+      <article class="dish-card menu-item" data-category="starter"><div class="dish-card-media"><img src="assets/images/dining.webp" alt="Shared restaurant plates on a table" loading="lazy"><span class="dish-badge">To share</span></div><div class="dish-card-body"><div class="dish-title"><h3>Market Sharing Board</h3><span class="price">$22</span></div><p>Seasonal vegetables, whipped feta, olives, grilled bread and pickles.</p><div class="tags"><span class="tag">Vegetarian</span></div></div></article>
+      <article class="dish-card menu-item" data-category="main"><div class="dish-card-media"><img src="assets/images/pasta.webp" alt="Pappardelle pasta with mushroom sauce" loading="lazy"><span class="dish-badge">Main</span></div><div class="dish-card-body"><div class="dish-title"><h3>Wild Mushroom Pappardelle</h3><span class="price">$24</span></div><p>House-made pasta, roasted mushrooms, thyme cream and parmesan.</p><div class="tags"><span class="tag">Vegetarian</span><span class="tag">Chef's pick</span></div></div></article>
+      <article class="dish-card menu-item" data-category="main"><div class="dish-card-media"><img src="assets/images/steak.webp" alt="Grilled sirloin steak with vegetables" loading="lazy"><span class="dish-badge">Main</span></div><div class="dish-card-body"><div class="dish-title"><h3>Charred Sirloin</h3><span class="price">$32</span></div><p>Herb butter, charred vegetables, peppercorn jus and crisp potatoes.</p><div class="tags"><span class="tag">Signature</span></div></div></article>
+      <article class="dish-card menu-item" data-category="main"><div class="dish-card-media"><img src="assets/images/pizza.webp" alt="Fresh basil and tomato pizza" loading="lazy"><span class="dish-badge">Main</span></div><div class="dish-card-body"><div class="dish-title"><h3>Oak &amp; Olive Pizza</h3><span class="price">$21</span></div><p>Slow tomato, fresh mozzarella, basil, roasted garlic and chilli oil.</p><div class="tags"><span class="tag">Vegetarian</span><span class="tag">Spicy option</span></div></div></article>
+      <article class="dish-card menu-item" data-category="dessert"><div class="dish-card-media"><img src="assets/images/dessert.webp" alt="Chocolate cake with cream" loading="lazy"><span class="dish-badge">Dessert</span></div><div class="dish-card-body"><div class="dish-title"><h3>Dark Chocolate Torte</h3><span class="price">$12</span></div><p>Vanilla cream, toasted hazelnut and seasonal berries.</p><div class="tags"><span class="tag">Vegetarian</span><span class="tag">Contains nuts</span></div></div></article>
+      <article class="dish-card menu-item" data-category="dessert"><div class="dish-card-media"><img src="assets/images/cafe.webp" alt="Tiramisu served with coffee" loading="lazy"><span class="dish-badge">Dessert</span></div><div class="dish-card-body"><div class="dish-title"><h3>Classic Tiramisu</h3><span class="price">$11</span></div><p>Espresso-soaked sponge, mascarpone and dark cocoa.</p><div class="tags"><span class="tag">Vegetarian</span></div></div></article>
+      <article class="dish-card menu-item" data-category="dessert"><div class="dish-card-media"><img src="assets/images/pasta.webp" alt="Decorative dessert with berries beside a pasta plate" loading="lazy"><span class="dish-badge">Dessert</span></div><div class="dish-card-body"><div class="dish-title"><h3>Seasonal Berry Pavlova</h3><span class="price">$12</span></div><p>Crisp meringue, vanilla cream, berries and citrus syrup.</p><div class="tags"><span class="tag">Gluten-aware</span></div></div></article>
+      <article class="dish-card menu-item" data-category="drink"><div class="dish-card-media"><img src="assets/images/dessert.webp" alt="Citrus cocktail beside dessert" loading="lazy"><span class="dish-badge">Drink</span></div><div class="dish-card-body"><div class="dish-title"><h3>Orchard Spritz</h3><span class="price">$12</span></div><p>Citrus, mint, sparkling soda and your choice of classic or alcohol-free.</p><div class="tags"><span class="tag">Alcohol-free option</span></div></div></article>
+      <article class="dish-card menu-item" data-category="drink"><div class="dish-card-media"><img src="assets/images/cafe.webp" alt="Freshly made latte in a cafe" loading="lazy"><span class="dish-badge">Drink</span></div><div class="dish-card-body"><div class="dish-title"><h3>House Coffee</h3><span class="price">$5</span></div><p>Espresso, long black, flat white, cappuccino or oat latte.</p><div class="tags"><span class="tag">Oat milk available</span></div></div></article>
+      <article class="dish-card menu-item" data-category="drink"><div class="dish-card-media"><img src="assets/images/dining.webp" alt="Wine glasses at a shared table" loading="lazy"><span class="dish-badge">Drink</span></div><div class="dish-card-body"><div class="dish-title"><h3>Curated Wine</h3><span class="price">$9</span></div><p>Rotating white, red and sparkling selections by the glass.</p><div class="tags"><span class="tag">Ask your server</span></div></div></article>
+    </div>
+  </div></section>
+  <section class="section section-cream"><div class="container"><div class="cta-band"><div><p class="kicker" style="color:#ffe2ce">Ready to join us?</p><h2>Reserve a table for your next meal.</h2><p>Let us know about dietary needs or celebrations when you book.</p></div><a class="btn btn-secondary" href="contact.html#reservation">Make a reservation</a></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">O&amp;O</span><span class="brand-text"><strong>Oak &amp; Olive</strong><span>Modern neighbourhood bistro</span></span></a>
+        <p class="footer-about">Season-led food, warm hospitality and memorable evenings in a relaxed neighbourhood setting.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+      <div><h3 class="footer-title">Explore</h3><ul class="footer-links"><li><a href="menu.html">Our menu</a></li><li><a href="about.html">Our story</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3 class="footer-title">Visit</h3><ul class="footer-links"><li><a href="contact.html#location">12 Orchard Lane</a></li><li><a href="tel:+1555014882">+1 (555) 014-882</a></li><li><a href="mailto:hello@oakandolive.example">Email us</a></li><li><a href="contact.html#hours">Opening hours</a></li></ul></div>
+      <div><h3 class="footer-title">Service</h3><ul class="footer-links"><li><a href="contact.html#reservation">Reservations</a></li><li><a href="#">Private dining</a></li><li><a href="#">Gift cards</a></li><li><a href="#">Dietary requests</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span data-current-year></span> Oak &amp; Olive. Demo content for template use.</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+  </div>
+</footer>
+<a class="floating-whatsapp" href="https://wa.me/1555014882" aria-label="Chat with us on WhatsApp">W</a>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
